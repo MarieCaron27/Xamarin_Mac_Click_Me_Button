@@ -1,0 +1,1 @@
+-v --force --timestamp=none --sign - /Users/marie/RiderProjects/click_me_btn_1/click_me_btn_1/bin/Debug/net10.0-macos/osx-arm64/click_me_btn_1.app/Contents/MonoBundle/libclrgc.dylib
